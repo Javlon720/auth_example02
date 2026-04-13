@@ -1,0 +1,8 @@
+{
+    "name": "@blog/api",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "--watch src/server.js",
+        "start": "--watch src/server.js"
+    }
+}
