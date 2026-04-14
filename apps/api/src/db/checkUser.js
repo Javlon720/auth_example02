@@ -1,0 +1,1 @@
+export default "select id , name , email , passwod from users where email = $1"

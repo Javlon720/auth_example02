@@ -1,8 +1,16 @@
 {
     "name": "@blog/api",
     "version": "1.0.0",
+    "type": "module",
     "scripts": {
-        "dev": "--watch src/server.js",
-        "start": "--watch src/server.js"
+        "dev": "node --watch src/server.js",
+        "start": "node  src/server.js"
+    },
+    "dependencies": {
+        "@fastify/cors": "^11.2.0",
+        "@shared/config": "workspace:*",
+        "argon2": "^0.44.0",
+        "fastify": "^5.8.4",
+        "pg": "^8.20.0"
     }
 }
